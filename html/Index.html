@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>VPTOURS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="container">
+        <img src="../images/vptours.png" alt="logo voyage">
+        <nav class="topnav">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#site">Nos sites</a></li>
+                <li><a href="#tableau">Tableau</a></li>
+                <li><a href="#avis">Avis</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<section id="accueil">
+    <img src="../images/paysage.jpg" alt="Paysage">
+
+    <div class="accueil-content">
+        <h1>Bienvenue au futur voyageur !</h1>
+        <p>Des voyages sur mesure pour des souvenirs inoubliables.</p>
+
+
+        <form action="/recherche" method="get">
+            <label for="question">Rechercher une destination :</label>
+            <input type="search" id="question" name="question" placeholder="Où souhaitez-vous aller ?" size="60">
+                       
+            <select id="Pays">
+                <option value="" disabled selected>Votre pays</option>
+                <optgroup label="Afrique">
+                    <option>Tunisie</option>
+                    <option>Algérie</option>
+                    <option>Maroc</option>
+                    <option>Égypte</option>
+                    <option>Mali</option>
+                </optgroup>
+                <optgroup label="Europe">
+                    <option>France</option>
+                    <option>Guadeloupe</option>
+                    <option>Italie</option>
+                    <option>Allemagne</option>
+                    <option>Espagne</option>
+                </optgroup>
+                <optgroup label="Amérique">
+                    <option>Guyana</option>
+                    <option>Canada</option>
+                    <option>Argentine</option>
+                    <option>Mexique</option>
+                    <option>Brésil</option>
+                </optgroup>
+                <optgroup label="Asie">
+                    <option>Japon</option>
+                    <option>Inde</option>
+                    <option>Corée</option>
+                    <option>Indonésie</option>
+                    <option>Thaïlande</option>
+                </optgroup>
+            </select>
+            
+            <button type="submit">Rechercher</button>
+
+    </div>
+</section>
+
+<section id="site">
+
+    <h2>Découvrez des destinations de rève, des activités et des circuits.</h2>
+
+    <ul>
+    <li><a href="Destinations.html">Destinations de rève</a></li>
+    <li><a href="Circuits.html">Circuits</a></li>
+    <li><a href="Offre.html">Offre spéciale</a></li>
+    <li><a href="Conseils.html">Conseils de voyage</a></li>
+    </ul>
+    
+</section>
+
+<section id="site">
+    <h2>Nos trois sites touristiques</h2>
+
+    <div class="destination">
+        <img src="../images/ayutthaya.jpeg" alt="Ayutthaya">
+        <div class="dest-text">
+            <h3>Ayutthaya</h3>
+            <a href="thailand.html">Thaïlande</a>
+            <p>
+            Ayutthaya, ancienne capitale du royaume de Siam, est l’un des sites historiques les plus fascinants de Thaïlande. Accessible en train, bus ou bateau depuis Bangkok, elle dévoile
+            des temples majestueux, des statues bouddhistes et des ruines impressionnantes classées à l’UNESCO. Très appréciée des voyageurs, la ville offre une plongée authentique dans 
+            l’histoire du pays, au cœur de paysages paisibles et chargés de mémoire.
+            </p>
+        </div>
+    </div>
+
+    <div class="destination">
+        <img src="../images/kairouan.jpg" alt="Kairouan">
+        <div class="dest-text">
+            <h3>Kairouan</h3>
+            <a href="tunisie.html">Tunisie</a>
+            <p>
+            Kairouan, située au cœur du pays, est l’une des villes les plus emblématiques de Tunisie. Accessible par la route depuis plusieurs grandes villes, elle offre un aperçu 
+            remarquable de l’héritage islamique et de son architecture ancestrale. Très appréciée des visiteurs, elle est célèbre pour sa Grande Mosquée, ses souks traditionnels et 
+            l’atmosphère spirituelle unique qui s’en dégage.
+            </p>
+        </div>
+    </div>
+
+    <div class="destination">
+        <img src="../images/musée_st_john.jpeg" alt="Musée Saint-John Perse">
+        <div class="dest-text">
+            <h3>Musée Saint-John Perse</h3>
+            <a href="guadeloupe.html">Guadeloupe</a>
+            <p>
+            Situé à Pointe-à-Pitre, le Musée Saint-John Perse rend hommage au poète et diplomate guadeloupéen. Facile d’accès en centre-ville, il attire les amateurs de littérature et 
+            d’histoire. Les visiteurs apprécient la richesse de ses collections, la beauté de l’architecture coloniale et les expositions temporaires qui mettent en valeur la culture locale.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="tableau">
+    <h2>Tableau récapitulatif</h2>
+
+    <table>
+        <tr>
+            <th>Site</th>
+            <th>Pays</th>
+            <th>Accès</th>
+            <th>Visites/an</th>
+            <th>Beauté</th>
+        </tr>
+        <tr>
+            <td>Ayutthaya</td>
+            <td>Thaïlande</td>
+            <td>Facile</td>
+            <td>~1,5 million</td>
+            <td>★★★★★</td>
+        </tr>
+        <tr>
+            <td>Kairouan</td>
+            <td>Tunisie</td>
+            <td>Facile</td>
+            <td>~500 000</td>
+            <td>★★★★★</td>
+        </tr>
+        <tr>
+            <td>Musée Saint-John Perse</td>
+            <td>France</td>
+            <td>Facile</td>
+            <td>~50 000</td>
+            <td>★★★★</td>
+        </tr>
+    </table>
+</section>
+
+<section id="avis">
+    <h2>Avis des visiteurs</h2>
+
+    <div class="block">
+        <img src="../images/Dupond.jpeg" alt="Marie Dupont">
+        <div class="info">
+            <h4>Marie Dupont</h4>
+            <p class="stars">★★★★★</p>
+            <p class="comment">Une expérience incroyable ! Les paysages sont magnifiques et les activités proposées étaient parfaites pour toute la famille.</p>
+        </div>
+    </div>
+
+    <div class="block">
+        <img src="../images/Ben.jpeg" alt="Ahmed Ben">
+        <div class="info">
+            <h4>Ahmed Ben</h4>
+            <p class="stars">★★★★☆</p>
+            <p class="comment">J’ai adoré la visite des sites historiques et la culture locale. Une destination à ne pas manquer !</p>
+        </div>
+    </div>
+
+
+    <div class="block">
+        <img src="../images/Martin.jpeg" alt="Photo de Laura Martin">
+        <div class="info">
+            <h4>Laura Martin</h4>
+            <p class="stars">★★★★★</p>
+            <p class="comment">Le service était excellent et les guides très sympathiques. Je recommande vivement cette expérience.</p>
+        </div>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+
+    <label>Nom :</label><br>
+    <input type="text" placeholder="Votre nom"><br><br>
+
+    <label>Email :</label><br>
+    <input type="email" placeholder="Votre email"><br><br>
+
+    <textarea placeholder="Votre message..." rows="5"></textarea><br><br>
+
+    <button>Envoyer</button>
+</section>
+
+<footer>
+    <p><img src="../images/DWD.png" alt="logo DWD"> © 2025 VPTOURS — Tous droits réservés <a href="#Mentions légales">#Mentions légalel</a></p>
+</footer>
+
+</body>
+</html>
